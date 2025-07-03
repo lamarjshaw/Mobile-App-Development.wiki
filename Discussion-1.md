@@ -16,6 +16,7 @@ I would still try to use full development platforms like Android Studio or Flutt
 GitHub is another great tool in the app development process. It’s a cloud based platform that helps manage code using version control. This means every time I make a change, I can track it, go back if something breaks, or share it with coworkers or teammates for review. GitHub also supports collaboration through issues, branches, and pull requests, making teamwork much smoother. In a business setting, GitHub helps speed up development cycles, reduce bugs through peer reviews, and keep everything organized in one place. Using GitHub also supports automated workflows, like running tests or publishing updates, which I think saves time and adds value by making releases more reliable.
 
 References
+
 Android. (2024). Android (operating system). Wikipedia. https://en.wikipedia.org/wiki/Android_(operating_system)
 Google. (2023a). TensorFlow Lite documentation. https://www.tensorflow.org/lite
 Google. (2023b). WorkManager overview. https://developer.android.com/topic/libraries/architecture/workmanager
