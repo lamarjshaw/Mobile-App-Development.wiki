@@ -15,11 +15,19 @@ GitHub is another great tool in the app development process. It’s a cloud-base
 References
 
 Android. (2024). Android (operating system). Wikipedia. https://en.wikipedia.org/wiki/Android_(operating_system)
+
 GitHub, Inc. (2025). GitHub: Where the world builds software. https://github.com/
+
 Google. (2023a). TensorFlow Lite documentation. https://www.tensorflow.org/lite
+
 Google. (2023b). WorkManager overview. https://developer.android.com/topic/libraries/architecture/workmanager
+
 Google. (2023c). Android 14 overview. Android Developers. https://developer.android.com/about/versions/14
+
 Google. (2025). Android 15 Beta 3 release notes. Android Developers. https://developer.android.com/about/versions/15
+
 Lifewire. (2025). Discover the evolution of Android. https://www.lifewire.com/android-versions-4173277
+
 MIT. (2025). MIT App Inventor – Get Started. http://appinventor.mit.edu/explore/get-started
+
 Wired. (2023). The top new Android 14 features. https://www.wired.com/story/how-to-download-android-14-and-features
