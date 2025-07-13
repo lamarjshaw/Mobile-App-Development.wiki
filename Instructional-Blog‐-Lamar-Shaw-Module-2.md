@@ -17,16 +17,26 @@ Let’s walk through the essentials. These are the initial steps that will get y
 Part 1: Installing the Android SDK
 
 1.	Go to the Android Developer Website: https://developer.android.com/studio and click Download Android Studio.
+
 2.	Run the Installer: Follow the setup wizard. Make sure to include Android SDK, AVD, and Emulator tools.
+
 3.	Open Android Studio: The setup wizard will guide you through initial configuration. The SDK path is usually detected automatically.
+
 4.	Check SDK Settings: Navigate to Preferences > Appearance & Behavior > System Settings > Android SDK and select the latest SDK versions and tools (API 30+).
 
+
 Part 2: Building & Running Your First App
+
 5.	Start a New Project: Choose 'Empty Activity', name it and select Java or Kotlin.
+
 6.	Design Your UI: In activity_main.xml, add a TextView and Button using the Design or Code tab.
+
 7.	Add Basic Functionality: In MainActivity.java or .kt, write code to show a Toast or navigate to another screen.
+
 8.	Set Up Your Emulator: Tools > AVD Manager > Create Virtual Device > Choose a phone model and system image.
+
 9.	Run Your App: Press the green Run button or Shift + F10, choose your emulator, and watch it launch.
+
 
 My Perspective: Cloud vs. Local App Development
 
